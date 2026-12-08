@@ -71,6 +71,7 @@ test_sources_with_glsl = [
   'bug/gitlab-16764.c',
   'bug/gitlab-16957.c',
   'bug/gitlab-16986.c',
+  'bug/gitlab-17145.c',
   'bug/intel-max-buffer-size.c',
   'func/4-vertex-buffers.c',
   'func/depthstencil/basic.c',
